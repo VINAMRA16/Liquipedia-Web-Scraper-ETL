@@ -27,6 +27,3 @@ The raw extraction resulted in a "Wide" matrix (16 Teams x 18 Matches). To prepa
 
 ### 📈 Analytics Engine (DAX)
 To teach Power BI the official BGMI 10-Point System, I wrote custom DAX logic to calculate Match Points on the fly, and built a `Cumulative Points` measure utilizing `CALCULATE`, `SUM`, and `FILTER` to track momentum dynamically across the X-Axis.
-
-### 🌐 Live Dashboard
-🔗 **[WINNER BMPS.png]**
