@@ -1,0 +1,13 @@
+# Power BI Files
+*.pbix
+
+# Excel and CSV Data Files
+*.xlsx
+*.csv
+
+# Python Cache and Virtual Environments
+__pycache__/
+*.pyc
+.env
+venv/
+env/
